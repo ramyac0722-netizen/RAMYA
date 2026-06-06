@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Invite-Only Performance Tracker",
+  "description": "Secure, invite-only performance tracker for private groups. Manage profiles, projects, products, components, tools, tasks, and document vaults in a highly controlled environment with Role-Based Access Control (RBAC).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
